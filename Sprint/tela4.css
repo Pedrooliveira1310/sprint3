@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(img/352d627e4c40280f4497d61e7c137f61b0a5a93b.png);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Caixa principal do cadastro */
+.container {
+    position: relative; /* Mantém a logo presa dentro */
+    margin-top: 60px;
+     background-color: rgba(62, 30, 18, 0.9); /* 0.9 = 90% opaco */
+    width: 750px;
+    padding: 35px 25px 25px 25px;
+    border-radius: 25px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Logo dentro do container */
+.imag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.imag img {
+    width: 100px;
+    height: auto;
+}
+
+/* Título */
+.container h1 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Subtítulos (Fornecedor, Nome, etc) */
+.container h2 {
+    font-size: 15px;
+    color: #F2C029;
+    margin: 8px 0 4px;
+    text-align: left;
+    margin-left: 25px;
+}
+
+/* Inputs */
+input[type="text"], 
+input[type="password"] {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+/* Botão */
+.entrar input {
+    width: 180px;
+    padding: 15px;
+    background-color: #854D24;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.entrar input:hover {
+    background-color: #32150E;
+    color: #F2C029;
+    border: 1px solid #854D24;
+}
+
+/* ====== LISTAGEM FORNECEDORES ====== */
+.fornecedor {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+    padding: 0;
+}
+
+/* Título da listagem */
+.fornecedor h1 {
+    font-size: 22px;
+    color: #fff;
+    background-color: rgba(62, 30, 18, 0.9); /* 0.9 = 90% opaco */
+    padding: 10px 0px;
+    width: 100%;
+}
+
+/* Container da tabela */
+.fornecedor .card-list {
+    background-color: rgba(62, 30, 18, 0.9); /* Fundo escuro semi-transparente */
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.fornecedor-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff; /* Texto branco */
+}
+
+.fornecedor-table thead th {
+    background-color: #854D24; /* Cor da marca */
+    color: #F2C029; /* Destaque dourado */
+    padding: 10px;
+    text-align: left;
+}
+
+.fornecedor-table tbody td {
+    background-color: rgba(255, 255, 255, 0.05); /* Fundo transparente leve */
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Borda arredondada última linha */
+.fornecedor-table tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 15px;
+}
+.fornecedor-table tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 15px;
+}
+
+/* Botões */
+.btn.edit {
+    background-color: #28a745;
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 10px;
+    transition: 0.3s;
+}
+.btn.edit:hover {
+    background-color: #1e7e34;
+}
+
+.btn.del {
+    background-color: #dc3545;
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 10px;
+    transition: 0.3s;
+}
+.btn.del:hover {
+    background-color: #a71d2a;
+}
+
+/* UPLOAD */
+.imagens {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.upload {
+    text-align: center;
+    padding: 10px;
+    background-color: #854D24;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.upload:hover {
+    background-color: #32150E;
+    color: #F2C029;
+    border: 1px solid #854D24;
+}
+
+/* Caixa de preview */
+.preview {
+    width: 100%;
+    height: 100px;
+    border: 2px dashed #ccc;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #999;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+        align-items: stretch;
+    }
+
+    /* Logo */
+    .imag {
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+
+    .imag img {
+        width: 90px;
+    }
+
+    /* Formulário */
+    .container {
+        width: 95%;
+        margin-top: 20px;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .container h1 {
+        font-size: 20px;
+    }
+
+    .container h2 {
+        font-size: 13px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .entrar input {
+        width: 100%;
+    }
+
+    /* Listagem */
+    .fornecedor h1 {
+        font-size: 18px;
+    }
+
+    .fornecedor-table {
+        font-size: 12px;
+    }
+
+    .fornecedor-table thead th,
+    .fornecedor-table tbody td {
+        padding: 6px;
+    }
+
+    .btn {
+        font-size: 11px;
+        padding: 4px 6px;
+        margin-right: 2px;
+    }
+}

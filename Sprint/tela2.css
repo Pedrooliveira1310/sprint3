@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-image: url(img/352d627e4c40280f4497d61e7c137f61b0a5a93b.png);
+  background-size: cover;
+  background-position: center;
+}
+
+/* Container roxo */
+.container {
+  background: rgba(93, 69, 188, 0.95); /* roxo translúcido */
+  border-radius: 40px;
+  padding: 40px 20px;
+  width: 90%;
+  max-width: 1000px;
+  text-align: center;
+  position: relative;
+}
+
+/* Logo */
+.logo {
+  width: 180px;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+/* Título */
+h1 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin: 0 0 5px;
+}
+
+/* Subtítulo */
+p {
+  color: #f3be0a;
+  margin: 0 0 30px;
+  font-size: 0.9rem;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  background: white;
+  padding: 15px 25px;
+  border-radius: 40px;
+  width: 100%;
+  max-width: 500px;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+li a img.icon {
+  width: 80px;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+li a:hover img.icon {
+  transform: scale(2.5);
+}
+
+li span {
+  color: black;
+}
+
+/* Botão sair */
+.sair {
+  display: block;
+  background: white;
+  border-radius: 40px;
+  padding: 12px 30px;
+  width: 150px;
+  margin: 30px auto 0;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.sair:hover {
+  color: #5d45bc;
+}
+
+/* Imagem da barra */
+.mao {
+  position: absolute;
+  bottom: -300px;   /* desce a mão para fora do container */
+  right: -470px;   /* joga para a direita */
+  width: 1000px;    /* aumenta o tamanho */
+  height: auto;
+  z-index: 10;     /* fica acima do container */
+}
+
+/* Responsividade */
+
+/* Telas até 1200px */
+@media (max-width: 1200px) {
+  .mao {
+    width: 700px;
+    bottom: -200px;
+    right: -300px;
+  }
+}
+
+/* Telas até 992px (tablet em paisagem) */
+@media (max-width: 992px) {
+  .mao {
+    width: 500px;
+    bottom: -150px;
+    right: -200px;
+  }
+}
+
+/* Telas até 768px (tablet em pé / celular grande) */
+@media (max-width: 768px) {
+  .mao {
+    width: 350px;
+    bottom: -120px;
+    right: -150px;
+  }
+}
+
+/* Telas até 480px (celulares menores) */
+@media (max-width: 480px) {
+  .mao {
+    width: 250px;
+    bottom: -90px;
+    right: -100px;
+  }
+
+  li {
+    width: 90%; /* botões mais largos em celular */
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}

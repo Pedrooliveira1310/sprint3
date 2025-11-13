@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Fornecedores</title>
+    <link rel="stylesheet" href="tela3.css">
+</head>
+<body>
+        <!-- Sistema de Cadastro -->
+    <main>
+     <div class="container">
+        <section class="imag">
+        <img src="img/a98f3be106c9acfd058a333536e85ea7e258169a.png" alt="logo" width="100px" height="auto">
+    </section>
+        <h1>Cadastro de Fornecedores</h1>
+    
+     <h2>Nome:</h2>
+    
+        <!-- Nome -->
+     <div class="nome">
+      <form action=""><!--criar um espaço para digitar-->
+        <label for="nome"></label><!-- nome fora do espaço -->
+        <input type="text" name="nome" id="nome" placeholder="Digite aqui.."> <!-- nome dentro do espaço-->
+        <br>
+    </form>
+    </div>
+
+        <!-- Email -->
+    <div class="email">
+        <h2>Email:</h2>
+        <form action=""><!--criar um espaço para digitar-->
+        <label for="nome"></label><!-- nome fora do espaço -->
+        <input type="text" name="nome" id="nome" placeholder="Digite aqui..">  <!-- nome dentro do espaço-->
+    </div>
+
+        <!-- Telefone -->
+    <div class="descricao">
+        <h2>Telefone:</h2>
+        <form action=""><!--criar um espaço para digitar-->
+        <label for="nome"></label><!-- nome fora do espaço -->
+        <input type="text" name="nome" id="nome" placeholder="Digite aqui..">  <!-- nome dentro do espaço-->
+    </div>
+
+
+        <!-- Botão Entrar -->
+        <div class="entrar">
+            <input type="reset" name="termos" value="Cadastrar">
+        </div>
+        </div>
+
+    </main>
+
+   <!-- Listagem de Produtos -->
+    <div class="fornecedor">
+        <h1>Listagem de Fornecedores</h1>
+        <div class="card-list">
+            <table class="fornecedor-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Descrição</th>
+                        <th>Preço</th>
+                        <th>Fornecedor</th>
+                        <th>Imagens</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- linhas de exemplo -->
+                    <tr>
+                        <td>1</td>
+                        <td>Fornecedor A</td>
+                        <td>contato@forna.com</td>
+                        <td>R$8.000</td>
+                        <td>A</td>
+                        <td> </td>
+                        <td>
+                            <button class="btn edit">Editar</button>
+                            <button class="btn del">Excluir</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Fornecedor B</td>
+                        <td>vendas@fornb.com</td>
+                        <td>R$9.200</td>
+                        <td>B</td>
+                        <td></td>
+                        <td>
+                            <button class="btn edit">Editar</button>
+                            <button class="btn del">Excluir</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    </body>
+</html>
